@@ -19,6 +19,6 @@ Elektroingenieur (B.Sc., TH Köln), der Software baut – vor allem **lokale KI-
 
 ### Stack
 
-Python · TypeScript · Next.js · Swift/SwiftUI · Ollama · ChromaDB · Supabase/PostgreSQL · Docker · Linux (self-hosted)
+Python · TypeScript · Next.js · Swift/SwiftUI · Ollama · ChromaDB · LangGraph · n8n · Supabase/PostgreSQL · Docker · Linux (self-hosted)
 
 📄 Portfolio mit Fallbeispielen: **[lucalauria98.github.io](https://lucalauria98.github.io)**
